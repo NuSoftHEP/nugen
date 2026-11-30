@@ -250,9 +250,9 @@ libdir	fq_dir		lib
 ####################################
 product		version		qual	flags		<table_format=2>
 art_root_io	v1_14_02	-
-dk2nugenie	v01_12_00b	-
+dk2nugenie	v01_13_00	-
 ifdh_art	v2_18_03	-
-nusimdata	v1_30_00	-
+nusimdata	v1_30_01	-
 nufinder        v1_03_01       -	only_for_build
 cetmodules	v3_27_04	-	only_for_build
 end_product_list
